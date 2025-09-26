@@ -1,0 +1,27 @@
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\Warehouse Management System.exe.config
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\Warehouse Management System.exe.manifest
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\Warehouse Management System.application
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\Warehouse Management System.exe
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\Warehouse Management System.pdb
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\ar\Warehouse Management System.resources.dll
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\bin\Debug\Guna.UI2.dll
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.csproj.AssemblyReference.cache
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.csproj.SuggestedBindingRedirects.cache
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.frmAbout.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.frmReport.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.InvoiceForm.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.POSForm.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.frmCategoriesManag.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.frmMain.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.frmProductManagement.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.Properties.Resources.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse_Management_System.POSForm.ar.resources
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.csproj.GenerateResource.cache
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.csproj.CoreCompileInputs.cache
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\ar\Warehouse Management System.resources.dll
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.TrustInfo.xml
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.exe.manifest
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.application
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.csproj.CopyComplete
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.exe
+C:\Users\knana\OneDrive\Desktop\عدنان محمدعادل البيش\Warehouse Management System\Warehouse Management System\obj\Debug\Warehouse Management System.pdb
